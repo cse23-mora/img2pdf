@@ -3,7 +3,7 @@ import "./PageHeader.css";
 
 function Header() {
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('gadget-theme') || 'dark';
+    return localStorage.getItem('gadget-theme') || 'light';
   });
 
   useEffect(() => {
